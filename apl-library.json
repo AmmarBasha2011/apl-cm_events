@@ -1,20 +1,20 @@
 {
-  "name": "cm_events",
-  "package": "cm-events",
-  "version": "1.0.0",
-  "title": "مكتبة cm_events — مكتبة events للغة APL للغة APL",
-  "description": "مكتبة events للغة APL. كلمات عربية للغة APL تلف حزمة events.",
-  "entry": "cm_events_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cm-events"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cm_events"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cm_events"
+ "name": "cm_events",
+ "package": "cm-events",
+ "version": "1.0.0",
+ "title": "مكتبة cm_events للغة APL",
+ "description": "مكتبة events للغة APL. كلمات عربية للغة APL تلف حزمة events.",
+ "entry": "cm_events_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cm-events"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cm_events"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cm_events"
 }
